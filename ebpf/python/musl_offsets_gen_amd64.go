@@ -29,6 +29,11 @@ var muslOffsets = map[Version]*MuslOffsets{
 		PthreadTsd:  136,
 		PthreadSize: 224,
 	},
+	// 1.2 testdata/alpine-amd64/3.15/usr/lib/debug/lib/ld-musl-x86_64.so.1.debug
+	{1, 2, 2}: {
+		PthreadTsd:  128,
+		PthreadSize: 200,
+	},
 	// 1.2 testdata/alpine-amd64/3.14/usr/lib/debug/lib/ld-musl-x86_64.so.1.debug
 	{1, 2, 2}: {
 		PthreadTsd:  128,
@@ -39,8 +44,8 @@ var muslOffsets = map[Version]*MuslOffsets{
 		PthreadTsd:  128,
 		PthreadSize: 200,
 	},
-	// 1.2 testdata/alpine-amd64/3.15/usr/lib/debug/lib/ld-musl-x86_64.so.1.debug
-	{1, 2, 2}: {
+	// 1.2 testdata/alpine-amd64/3.16/usr/lib/debug/lib/ld-musl-x86_64.so.1.debug
+	{1, 2, 3}: {
 		PthreadTsd:  128,
 		PthreadSize: 200,
 	},
@@ -49,28 +54,13 @@ var muslOffsets = map[Version]*MuslOffsets{
 		PthreadTsd:  128,
 		PthreadSize: 200,
 	},
-	// 1.2 testdata/alpine-amd64/3.16/usr/lib/debug/lib/ld-musl-x86_64.so.1.debug
-	{1, 2, 3}: {
-		PthreadTsd:  128,
-		PthreadSize: 200,
-	},
-	// 1.2 testdata/alpine-amd64/3.19/usr/lib/debug/lib/ld-musl-x86_64.so.1.debug
-	{1, 2, 4}: {
-		PthreadTsd:  128,
-		PthreadSize: 200,
-	},
 	// 1.2 testdata/alpine-amd64/3.18/usr/lib/debug/lib/ld-musl-x86_64.so.1.debug
 	{1, 2, 4}: {
 		PthreadTsd:  128,
 		PthreadSize: 200,
 	},
-	// 1.2 testdata/alpine-amd64/3.21/usr/lib/debug/lib/ld-musl-x86_64.so.1.debug
-	{1, 2, 5}: {
-		PthreadTsd:  128,
-		PthreadSize: 200,
-	},
-	// 1.2 testdata/alpine-amd64/3.22/usr/lib/debug/lib/ld-musl-x86_64.so.1.debug
-	{1, 2, 5}: {
+	// 1.2 testdata/alpine-amd64/3.19/usr/lib/debug/lib/ld-musl-x86_64.so.1.debug
+	{1, 2, 4}: {
 		PthreadTsd:  128,
 		PthreadSize: 200,
 	},
@@ -84,7 +74,22 @@ var muslOffsets = map[Version]*MuslOffsets{
 		PthreadTsd:  128,
 		PthreadSize: 200,
 	},
+	// 1.2 testdata/alpine-amd64/3.21/usr/lib/debug/lib/ld-musl-x86_64.so.1.debug
+	{1, 2, 5}: {
+		PthreadTsd:  128,
+		PthreadSize: 200,
+	},
+	// 1.2 testdata/alpine-amd64/3.22/usr/lib/debug/lib/ld-musl-x86_64.so.1.debug
+	{1, 2, 5}: {
+		PthreadTsd:  128,
+		PthreadSize: 200,
+	},
 	// 1.2 testdata/alpine-amd64/3.24/usr/lib/debug/lib/ld-musl-x86_64.so.1.debug
+	{1, 2, 6}: {
+		PthreadTsd:  128,
+		PthreadSize: 200,
+	},
+	// 1.2 testdata/alpine-amd64/3.25/usr/lib/debug/lib/ld-musl-x86_64.so.1.debug
 	{1, 2, 6}: {
 		PthreadTsd:  128,
 		PthreadSize: 200,
